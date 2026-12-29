@@ -1,8 +1,5 @@
 # Privacy-Preserving Federated Learning for ECG Arrhythmia Classification
 
-**Assignment 2**
-**Student Name:** _________________
-**Student ID:** _________________
 
 ## 1. Overview
 
@@ -76,19 +73,205 @@ Accuracy, precision, recall and F1 (macro and weighted), ROC-AUC and PR-AUC, per
 
 **Overall metrics (global test set)**
 
-| Model | Accuracy | Precision (Macro) | Recall (Macro) | F1 (Macro) | F1 (Weighted) | ROC-AUC (Macro) | PR-AUC (Macro) |
-|---|---|---|---|---|---|---|---|
-| FedAvg (IID) | | | | | | | |
-| FedAvg (Non-IID) | | | | | | | |
-| Centralized | | | | | | | |
+ 
+  1 to 3 of 3 entries Filter  indexAccuracyPrecision (Macro)Precision (Weighted)Recall (Macro)Recall (Weighted)F1 (Macro)F1 (Weighted)ROC-AUC (Macro)PR-AUC (Macro)FedAvg (IID)0.9830.95840.98270.86120.9830.90230.9820.98980.9339FedAvg (Non-IID)0.94710.86740.94650.69360.94710.75310.93990.96960.831Centralized0.98690.96570.98660.88840.98690.92250.98640.99530.954Show 102550100  per pageLike what you see? Visit the data table notebook to learn more about interactive tables.
+
 
 **Per-class recall**
+ 
+  
+    
 
-| Model | N | S | V | F | Q |
-|---|---|---|---|---|---|
-| FedAvg (IID) | | | | | |
-| FedAvg (Non-IID) | | | | | |
-| Centralized | | | | | |
+    .dataframe tbody tr th:only-of-type {
+        vertical-align: middle;
+    }
+
+    .dataframe tbody tr th {
+        vertical-align: top;
+    }
+
+    .dataframe thead th {
+        text-align: right;
+    }
+
+
+  
+    
+      
+      FedAvg (IID)
+      FedAvg (Non-IID)
+      Gap (IID - Non-IID)
+    
+  
+  
+    
+      Accuracy
+      0.9830
+      0.9471
+      0.0359
+    
+    
+      Precision (Macro)
+      0.9584
+      0.8674
+      0.0910
+    
+    
+      Precision (Weighted)
+      0.9827
+      0.9465
+      0.0362
+    
+    
+      Recall (Macro)
+      0.8612
+      0.6936
+      0.1676
+    
+    
+      Recall (Weighted)
+      0.9830
+      0.9471
+      0.0359
+    
+    
+      F1 (Macro)
+      0.9023
+      0.7531
+      0.1492
+    
+    
+      F1 (Weighted)
+      0.9820
+      0.9399
+      0.0421
+    
+    
+      ROC-AUC (Macro)
+      0.9898
+      0.9696
+      0.0202
+    
+    
+      PR-AUC (Macro)
+      0.9339
+      0.8310
+      0.1029
+    
+    
+      Recall N
+      0.9974
+      0.9958
+      0.0016
+    
+    
+      Recall S
+      0.6709
+      0.7068
+      -0.0360
+    
+    
+      Recall V
+      0.9489
+      0.4686
+      0.4803
+    
+    
+      Recall F
+      0.7019
+      0.3230
+      0.3789
+    
+    
+      Recall Q
+      0.9869
+      0.9739
+      0.0131
+    
+  
+
+
+    
+
+  
+    
+
+  
+    
+  
+    
+
+  
+    .colab-df-container {
+      display:flex;
+      gap: 12px;
+    }
+
+    .colab-df-convert {
+      background-color: #E8F0FE;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: none;
+      fill: #1967D2;
+      height: 32px;
+      padding: 0 0 0 0;
+      width: 32px;
+    }
+
+    .colab-df-convert:hover {
+      background-color: #E2EBFA;
+      box-shadow: 0px 1px 2px rgba(60, 64, 67, 0.3), 0px 1px 3px 1px rgba(60, 64, 67, 0.15);
+      fill: #174EA6;
+    }
+
+    .colab-df-buttons div {
+      margin-bottom: 4px;
+    }
+
+    [theme=dark] .colab-df-convert {
+      background-color: #3B4455;
+      fill: #D2E3FC;
+    }
+
+    [theme=dark] .colab-df-convert:hover {
+      background-color: #434B5C;
+      box-shadow: 0px 1px 3px 1px rgba(0, 0, 0, 0.15);
+      filter: drop-shadow(0px 1px 2px rgba(0, 0, 0, 0.3));
+      fill: #FFFFFF;
+    }
+  
+
+    
+      const buttonEl =
+        document.querySelector('#df-ec25b0fb-6573-4380-9cb6-b638793bd682 button.colab-df-convert');
+      buttonEl.style.display =
+        google.colab.kernel.accessAllowed ? 'block' : 'none';
+
+      async function convertToInteractive(key) {
+        const element = document.querySelector('#df-ec25b0fb-6573-4380-9cb6-b638793bd682');
+        const dataTable =
+          await google.colab.kernel.invokeFunction('convertToInteractive',
+                                                    [key], {});
+        if (!dataTable) return;
+
+        const docLinkHtml = 'Like what you see? Visit the ' +
+          '<a target="_blank" href=https://colab.research.google.com/notebooks/data_table.ipynb>data table notebook</a>'
+          + ' to learn more about interactive tables.';
+        element.innerHTML = '';
+        dataTable['output_type'] = 'display_data';
+        await google.colab.output.renderOutput(dataTable, element);
+        const docLink = document.createElement('div');
+        docLink.innerHTML = docLinkHtml;
+        element.appendChild(docLink);
+      }
+    
+  
+
+
+    
+  
+
 
 **Client data split**
 ![Client split](results/client_split.png)
