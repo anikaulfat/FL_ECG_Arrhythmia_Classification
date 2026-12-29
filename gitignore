@@ -1,0 +1,7 @@
+# downloaded dataset (re-downloaded by the notebook)
+mitdb/
+results.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
